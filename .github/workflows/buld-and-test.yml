@@ -6,9 +6,12 @@ jobs:
   build-test:
     runs-on: ubuntu-latest
     steps:
-      - name: 💀 build app 💀
+      - name : 💀 install dependencies 💀
         uses: actions/checkout@v6
-      - run: npm run build
+      - run: npm install
+
+      - name: 💀 build app 💀
+        run: npm run build
 
       - name: 💀 run tests 💀
         run: npm test
