@@ -9,12 +9,9 @@ jobs:
       - name : 💀 install dependencies 💀
         uses: actions/checkout@v6
       - run: npm install
-        echo: "Dependencies installed successfully"
 
       - name: 💀 build app 💀
         run: npm run build
-        echo : "Build completed successfully"
 
       - name: 💀 run tests 💀
         run: npm test
-        echo : "Tests executed successfully"
