@@ -10,7 +10,7 @@ jobs:
         uses: actions/checkout@v6
       - run: npm install
 
-      - name: 💀 sca 💀
+      - name: 💀 sca execution 💀
         run: npm audit
 
       - name: 💀 build app 💀
