@@ -1,0 +1,11 @@
+name: Hello World Test
+
+on: [push]
+
+jobs:
+  hello-world:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 💀 check text file 💀
+        uses: actions/checkout@v6
+      - run: cat hello_world.txt
