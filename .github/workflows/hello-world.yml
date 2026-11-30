@@ -8,4 +8,4 @@ jobs:
     steps:
       - name: 💀 check text file 💀
         uses: actions/checkout@v6
-      - run: cat hello_world.txt
+      - run: echo "$(cat hello_world.txt)"
