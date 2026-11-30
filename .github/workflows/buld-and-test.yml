@@ -1,0 +1,14 @@
+name: Build and Test 
+
+on: [push]
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 💀 build app 💀
+        uses: actions/checkout@v6
+      - run: npm run build
+
+      - name: 💀 run tests 💀
+        run: npm test
